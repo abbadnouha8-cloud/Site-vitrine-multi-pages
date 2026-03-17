@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaTech - Galerie</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .gallery figure {
+            margin: 0;
+        }
+        .gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+        .gallery figcaption {
+            text-align: center;
+            margin-top: 10px;
+            font-weight: bold;
+            color: #007bff;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">NovaTech</div>
+        <ul>
+            <li><a href="../index.html">Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html" class="active">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="section">
+        <h2>Notre Galerie</h2>
+        <p>Images responsives avec &lt;picture&gt; et srcset</p>
+
+        <div class="gallery">
+
+            <!-- 1. Développement Web -->
+            <figure>
+                <picture>
+                    <source srcset="https://picsum.photos/id/1015/800/600" media="(min-width: 800px)">
+                    <img src="https://picsum.photos/id/1015/600/400" 
+                         alt="Développement Web" 
+                         loading="lazy">
+                </picture>
+                <figcaption>Développement Web</figcaption>
+            </figure>
+
+            <!-- 2. Intelligence Artificielle -->
+            <figure>
+                <picture>
+                    <source srcset="https://picsum.photos/id/201/800/600" media="(min-width: 800px)">
+                    <img src="https://picsum.photos/id/201/600/400" 
+                         alt="Intelligence Artificielle" 
+                         loading="lazy">
+                </picture>
+                <figcaption>Intelligence Artificielle</figcaption>
+            </figure>
+
+            <!-- 3. Notre Équipe -->
+            <figure>
+                <picture>
+                    <source srcset="https://picsum.photos/id/1005/800/600" media="(min-width: 800px)">
+                    <img src="https://picsum.photos/id/1005/600/400" 
+                         alt="Notre équipe" 
+                         loading="lazy">
+                </picture>
+                <figcaption>Notre Équipe</figcaption>
+            </figure>
+
+            <!-- 4. Applications Mobiles -->
+            <figure>
+                <picture>
+                    <source srcset="https://picsum.photos/id/106/800/600" media="(min-width: 800px)">
+                    <img src="https://picsum.photos/id/106/600/400" 
+                         alt="Applications Mobiles" 
+                         loading="lazy">
+                </picture>
+                <figcaption>Applications Mobiles</figcaption>
+            </figure>
+
+            <!-- 5. Cybersécurité -->
+            <figure>
+                <picture>
+                    <source srcset="https://picsum.photos/id/180/800/600" media="(min-width: 800px)">
+                    <img src="https://picsum.photos/id/180/600/400" 
+                         alt="Cybersécurité" 
+                         loading="lazy">
+                </picture>
+                <figcaption>Cybersécurité</figcaption>
+            </figure>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 NovaTech - Tous droits réservés</p>
+        <ul>
+            <li><a href="../index.html">Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
